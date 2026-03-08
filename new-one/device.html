@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Your Device - Ledger</title>
+    <link rel="icon" href="assets/img/fav.png">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <img src="assets/img/ledger.png" alt="Ledger">
+            </a>
+        </div>
+    </header>
+
+    <!-- Device Section -->
+    <section class="device-section">
+        <div class="container">
+            <h1>Select Your Ledger Device</h1>
+            <p class="subtitle">Choose your device to begin secure wallet setup</p>
+            
+            <div class="device-grid">
+                <div class="device-card" onclick="window.location.href='recovery.html'">
+                    <div class="device-img">
+                        <img src="assets/img/nano-s.png" alt="Ledger Nano S Plus" 
+                             onerror="this.parentElement.innerHTML='💳'"
+                             style="max-width: 180px; max-height: 180px;">
+                    </div>
+                    <h3>Ledger Nano S Plus</h3>
+                    <p>The perfect entry-level hardware wallet for managing your crypto assets securely</p>
+                    <button class="btn-device">Select Device</button>
+                </div>
+
+                <div class="device-card" onclick="window.location.href='recovery.html'">
+                    <div class="device-img">
+                        <img src="assets/img/nano-x.png" alt="Ledger Nano X"
+                             onerror="this.parentElement.innerHTML='🔐'"
+                             style="max-width: 180px; max-height: 180px;">
+                    </div>
+                    <h3>Ledger Nano X</h3>
+                    <p>Premium hardware wallet with Bluetooth connectivity for on-the-go crypto management</p>
+                    <button class="btn-device">Select Device</button>
+                </div>
+
+                <div class="device-card" onclick="window.location.href='recovery.html'">
+                    <div class="device-img">
+                        <img src="assets/img/stax.png" alt="Ledger Stax"
+                             onerror="this.parentElement.innerHTML='📱'"
+                             style="max-width: 180px; max-height: 180px;">
+                    </div>
+                    <h3>Ledger Stax</h3>
+                    <p>Next-generation hardware wallet with curved E Ink touchscreen and wireless charging</p>
+                    <button class="btn-device">Select Device</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Ledger. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="index.html">Privacy Policy</a>
+                <a href="index.html">Terms of Service</a>
+                <a href="index.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

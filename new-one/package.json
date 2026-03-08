@@ -1,0 +1,13 @@
+{
+  "name": "ledger-premium",
+  "version": "1.0.0",
+  "description": "Premium Ledger wallet website clone",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx serve",
+    "start": "npx serve"
+  },
+  "keywords": ["ledger", "cryptocurrency", "wallet", "web3"],
+  "author": "",
+  "license": "MIT"
+}
